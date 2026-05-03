@@ -67,8 +67,11 @@ I'm **Shojol Ahmed**, a Computer Science student at **BUBT (Bangladesh Universit
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ShojolAhmed&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShojolAhmed&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+<!-- Stats -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ShojolAhmed&theme=tokyonight" height="165"/>
+
+<!-- Languages -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ShojolAhmed&theme=tokyonight" height="165"/>
 
 </div>
 
