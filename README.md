@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Typing SVG Banner -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=4F8EF7&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Shojol+Ahmed+%F0%9F%91%8B;Game+%26+Mobile+App+Developer;CSE+Student+%40+BUBT;Always+Learning%2C+Always+Building)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=4F8EF7&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Shojol+Ahmed+%F0%9F%91%8B;Aspiring+AI+Engineer;CSE+Student+%40+BUBT;Learning+ML%2C+Deep+Learning+%26+LLMs)](https://git.io/typing-svg)
 
 <br/>
 
@@ -11,55 +11,80 @@
 
 ---
 
-## 👨‍💻 About Me
+## 🤖 About Me
 
-I'm **Shojol Ahmed**, a Computer Science student at **BUBT (Bangladesh University of Business and Technology)**, passionate about crafting immersive game experiences and intuitive mobile applications. I love turning ideas into interactive, real-world products — whether it's a game that challenges the player or an app that solves everyday problems.
+I'm **Shojol Ahmed**, a Computer Science student at **BUBT (Bangladesh University of Business and Technology)**, currently focused on becoming an **AI Engineer**. I'm building my foundation in machine learning, deep learning, and applied AI systems — moving from classic software and app development into designing and deploying intelligent, data-driven applications.
 
-- 🎓 **3rd Year CS Student** at BUBT
-- 🎮 Built a **puzzle-platformer game** as my 2nd year project
-- 📱 Exploring the world of **Flutter** for cross-platform app development
-- 🌱 Always learning, always leveling up
-- 💼 **Open to internships, collaborations, and growth opportunities**
+- 🎓 **CS Student** at BUBT
+- 🧠 Currently deep-diving into **Machine Learning & Deep Learning** fundamentals
+- 🔬 Exploring **LLMs, NLP, and applied AI tooling** (LangChain, Hugging Face, OpenAI/Anthropic APIs)
+- 🛠️ Background in **software, mobile, and game development** — now channeling that into building AI-powered products
+- 🌱 Learning in public: courses, papers, and hands-on projects
+- 💼 **Open to AI/ML internships, research collaborations, and mentorship**
 
 ---
 
 ## 🛠️ Tech Stack & Skills
 
-### 🖥️ Programming Languages
+### 🧠 AI / Machine Learning
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+### 🗣️ LLMs & Applied AI
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+
+### 🖥️ Core Programming
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
-### 📱 Mobile & App Development
+### 📱 Software / App Background
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Tkinter](https://img.shields.io/badge/Tkinter-FF6F00?style=for-the-badge&logo=python&logoColor=white)
-
-### 🎮 Game Development
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white)
-![Pygame](https://img.shields.io/badge/Pygame-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🍔 [Fooder App](https://github.com/ShojolAhmed/fooder_app)
-> A simple demo food delivery app built with **Flutter**, designed to showcase essential Flutter UI components, navigation, and state management in action.
+### 🤖 [AI Chatbot with Calendar Integration](https://github.com/ShojolAhmed/chatbot)
+> An AI-powered chatbot built with **Python + FastAPI**, using LLM tool calling to understand natural language scheduling requests (e.g. "I have my Computer Network Mid next Sunday") and create events directly in **Google Calendar** via OAuth 2.0. My most direct project yet into applied AI — combining LLM reasoning with real-world tool use.
 
-`Flutter` `Dart` `Mobile Development`
+`Python` `FastAPI` `LLM Tool Calling` `Google Calendar API` `OAuth 2.0`
 
 ---
 
 ### 📊 [Student Skill Tracker App](https://github.com/ShojolAhmed/student-skill-tracker-app)
-> A full-featured skill tracking system developed as a **DBMS course project**, allowing students to log, manage, and visualize their academic and technical skills.
+> A full-featured skill tracking system built as a **DBMS course project** — laid the groundwork for thinking about structured data, which now feeds into my interest in data-driven ML pipelines.
 
 `Database Management` `CRUD` `Python`
 
 ---
 
+### 🍔 [Fooder App](https://github.com/ShojolAhmed/fooder_app)
+> A demo food delivery app built with **Flutter**, showcasing UI, navigation, and state management — part of my broader software engineering foundation.
+
+`Flutter` `Dart` `Mobile Development`
+
+---
+
 ### 🧩 [Puzzle Platformer Game](https://github.com/ShojolAhmed/puzzle-platformer-game)
-> An original puzzle-platformer game currently in active development using **PyGame**, created as a 2nd year CS project. Combines tricky level design with satisfying mechanics.
+> An original puzzle-platformer built with **PyGame** as a 2nd year CS project — where I first got hands-on with Python before pivoting that experience toward ML and AI work.
 
 `PyGame` `Game Design` `Python`
+
+---
+
+## 📚 Currently Learning
+
+- 🔢 Linear algebra, probability & statistics for ML
+- 🧠 Neural networks and deep learning fundamentals
+- 🗣️ Prompt engineering and LLM application development
+- 📈 Data preprocessing, model evaluation, and MLOps basics
 
 ---
 
@@ -85,7 +110,7 @@ I'm **Shojol Ahmed**, a Computer Science student at **BUBT (Bangladesh Universit
 
 ## 🤝 Let's Connect
 
-I'm always open to learning from others, collaborating on interesting projects, or landing my first internship. Feel free to reach out!
+I'm always open to learning from others, collaborating on AI/ML projects, or landing my first AI engineering internship. Feel free to reach out!
 
 <div align="center">
 
@@ -99,6 +124,6 @@ I'm always open to learning from others, collaborating on interesting projects, 
 
 <div align="center">
 
-*"Every great game, every great app — starts with a single line of code."*
+*"Every great model, every great system — starts with a single line of code."*
 
 </div>
